@@ -12,6 +12,7 @@
 -nGlobal Settings are the ones that apply to the whole graph that has accumulated ratings as data points), which include the background color and type of graphs (bar, pie, scatter). And Specific Data Point Settings include bar color and data point color. 
 - The user will have an option of viewing the moods in the list mode or in the graph mode.
 - Below may help you understand what the rules would look like and the three different parts of my DSL. 
-![](MoodTracker/IMG_2161.JPG)
+![](https://github.com/wpark/MoodTracker/blob/master/IMG_2161.JPG)
+
 
 
