@@ -1,7 +1,12 @@
 # Project description
 
 ## Motivation
+- I was initially planning to implement the DSL that would generate coloring pages from existing image files, but it felt more of an application than a language. So I've decided to go for another DSL idea, which is MoodTracker, which users will use to log a simple entry describing their overall mood of a day, rate the mood, and create a graph with the ratings as data points. 
 
 ## Language domain
+- In five words, simple logging of daily moods.
+- Using the DSL, users will be able to log a simple entry describing their overall mood of a day, rate the mood, and create a graph with the daily ratings as data points. The simple entry will consist of the when, what, why, and where components. Not all components have to be used. 
 
 ## Language design
+- This DSL will have natural-language like rules. In the entry, when the user specifies the date, it has to come after "On "; What they felt comes after "I felt "; Why comes after "because "; and if applicable, where comes after "at ". After they enter this log using this syntax, they will also be able to, under some defined rules (TBD), rate the overall mood, and change the global settings and the specific data points settings. 
+### Global settings (settings that apply to the whole graph that has accumulated ratings as data points)
