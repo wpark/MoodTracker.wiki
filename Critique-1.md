@@ -1,3 +1,9 @@
-Critique by: _replace with your name_
+Critique by: Justin Chan
 
-_replace with critique_
+After out discussion in class and reading your Project Description and Plan, I agree that this project MoodTracker has more DSL aspects that the coloring page idea so it seems to be a better choice of a project. The argument for a DSL over an app in this case is strong because input involves multiple components which are easier to type then to input in a mouse-and-keyboard manipulated GUI. It would be interesting to hear more about the motivation of the project - in my opinion the mood tracker would be useful for self-reflection, maintaining balance and mental and physical well-being. 
+
+The language syntax designed so far - "On", "I felt", "because", and "at" - feels intuitive. One thing to watch out for is inputs that are not valid (Ex: after "On", the day is mispelled or the value inputted for the overall mood is out of the valid range) where it would be useful to have error messages.
+
+In class, I got the impression that your main challenge is that the good visualization libraries -  in terms of the visual appeal, ease-of-use, and community support - are in Python but that Scala is the host language that is the easiest to implement the parser for the kind of DSL you want to implement (at least given our current experience). In hindsight, I am not sure how it would be possible to bridge the two languages in this way. Perhaps it might just be easier to implement all of the DSL in Python? 
+
+The plan seems well thought out and I agree that due to Thanksgiving, we actually have less time than anticipated and the notion of testing every step of the implementation is sensible. 
