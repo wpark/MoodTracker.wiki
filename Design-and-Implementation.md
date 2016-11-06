@@ -17,11 +17,18 @@ When actually using natural language, people would say just "today", instead of 
 I have not yet decided whether I should make the user put a comma after each on, I felt, because, or at.  
 As of now, users can say `On 3 days ago` and the intermediate part of the langauge will automatically convert it into a date object. My stretch goal is to allow users to say "On Thursday" to mark a Thursday of the current week. 
 
+Based on the feedback I got last week, I now plan on creating error messages, just in case users misspell; Something like "Please check if you spelled "on", "I felt", "because", and "at" correctly. 
+
 ## Example computations
 
 ## Language implementation
+My DSL is going to be an external one, as 
+
+My original plan was to write the intermediate part and the part that creates graphs in Python, and the parser in Scala, because there are really visually satisfying graph libraries in Python whereas there are parser combinators in Scala that are easy to use. However, I'm not fully sure how to bridge those two together, I plan on parsing in Python as well for now. And if I can't find good parser combinators in Python, I'll switch to Scala. 
+
 I've started implementing the intermediate part of the language, between parsing and creating graphs. 
 There's a class calls Entry. It has the default constructor, entry_list, a list made of values of what, why, where, and rating. It also constructs date by converting the date string into a date object. 
 
-Based on the feedback I got last week, I now plan on creating error messages, just in case users misspell; Something like "Please check if you speled on, I felt, because, and at correctly. 
+
+
 
