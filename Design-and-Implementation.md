@@ -4,6 +4,7 @@
 My DSL will really look like natural language on the user end.
 
 An example would be:
+
 `On Today, 
 
  I felt really stressed out,
@@ -22,5 +23,5 @@ As of now, users can say `On 3 days ago` and the intermediate part of the langau
 I've started implementing the intermediate part of the language, between parsing and creating graphs. 
 There's a class calls Entry. It has the default constructor, entry_list, a list made of values of what, why, where, and rating. It also constructs date by converting the date string into a date object. 
 
-Based on the feedback I got last week, I now plan on creating error messages, just in case users mispell; Something like "Please check if you spelled on, I felt, because, and at correctly. 
+Based on the feedback I got last week, I now plan on creating error messages, just in case users misspell; Something like "Please check if you speled on, I felt, because, and at correctly. 
 
