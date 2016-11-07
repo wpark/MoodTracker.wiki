@@ -5,9 +5,8 @@ My DSL will really look like natural language on the user end.
 
 An example would be:
 
-`On Today, 
-
- I felt really stressed out,
+`On Today,` 
+ `I felt really stressed out,`
 
  because I had too much work,
 
