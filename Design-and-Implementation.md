@@ -56,11 +56,12 @@ The list view will show the follwing:
 * Where: home
 * Rating: 8
 
+
 * When: Sunday, Nov 6th 2016
 * What: Really stressed out
 * Why: I had too much work
 * Where: School
-* Rating: 4
+* Rating: 3
 
 I haven't got to create a graph yet.
 
