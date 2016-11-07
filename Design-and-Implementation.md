@@ -67,8 +67,7 @@ My DSL is going to be an external one, as it will be parsed independently, looki
 
 My original plan was to write the intermediate part and the part that creates graphs in Python, and the parser in Scala, because there are really visually satisfying graph libraries in Python whereas there are parser combinators in Scala that are easy to use. However, I'm not fully sure how to bridge those two together, I plan on parsing in Python as well for now. And if I can't find good parser combinators in Python, I'll switch to Scala. 
 
-I've started implementing the intermediate part of the language, between parsing and creating graphs. 
-There's a class calls Entry. It has the default constructor, entry_list, a list made of values of what, why, where, and rating. It also constructs date by converting the date string into a date object. 
+
 
 
 
