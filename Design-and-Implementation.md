@@ -15,7 +15,9 @@ An example would be:
 
 When actually using natural language, people would say just "today", instead of `on today`. However, in this DSL,  users are to specify when following "on", what following "I felt", why following "because", and where following "at". 
 I have not yet decided whether I should make the user put a comma after each on, I felt, because, or at.  
-As of now, users can say `On 3 days ago` and the intermediate part of the langauge will automatically convert it into a date object. My stretch goal is to allow users to say "On Thursday" to mark a Thursday of the current week. 
+As of now, users can say in `3 days ago` and the intermediate part of the language will automatically convert it into a date object. My stretch goal is to allow users to say "On Thursday" to mark a Thursday of the current week. 
+
+In addition to the statements following the natural-language-like rules, users will be able to say `rating:` followed by an integer indicating how good or bad their overall mood was of the day. 1 will be the lowest, representing users' stress, sadness, etc., and 10 will be the maximum. 
 
 Based on the feedback I got last week, I now plan on creating error messages, just in case users misspell; Something like "Please check if you spelled "on", "I felt", "because", and "at" correctly. 
 
