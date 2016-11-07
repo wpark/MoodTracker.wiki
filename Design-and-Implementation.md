@@ -6,11 +6,12 @@ My DSL will really look like natural language on the user end.
 An example would be:
 
 `On Today,` 
+
  `I felt really stressed out,`
 
- because I had too much work,
+ `because I had too much work,`
 
- at school`
+ `at school`
 
 When actually using natural language, people would say just "today", instead of `on today`. However, in this DSL,  users are to specify when following "on", what following "I felt", why following "because", and where following "at". 
 I have not yet decided whether I should make the user put a comma after each on, I felt, because, or at.  
