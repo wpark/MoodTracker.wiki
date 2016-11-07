@@ -20,6 +20,47 @@ As of now, users can say `On 3 days ago` and the intermediate part of the langau
 Based on the feedback I got last week, I now plan on creating error messages, just in case users misspell; Something like "Please check if you spelled "on", "I felt", "because", and "at" correctly. 
 
 ## Example computations
+There's going to be the list mode, where the user can see all the data they've ever inputted, and the graph mode.
+
+If they've inputted the following,
+
+`On Today,` 
+
+ `I felt really stressed out,`
+
+ `because I had too much work,`
+
+ `at school.`
+ 
+ `rating: 3`
+
+
+
+`On Tuesday,` 
+
+ `I felt happy,`
+
+ `because I got to see my family,`
+
+ `at home.`
+
+ `rating: 8`
+
+The list view will show the follwing:
+
+* When: Tuesday, Nov 1st 2016
+* What: Happy
+* Why: I got to see my family
+* Where: home
+* Rating: 8
+
+* When: Sunday, Nov 6th 2016
+* What: Really stressed out
+* Why: I had too much work
+* Where: School
+* Rating: 4
+
+I haven't got to create a graph yet.
 
 ## Language implementation
 My DSL is going to be an external one, as it will be parsed independently, looking nothing like the host language (Python or/and Scala). The users will be able to write and interact in this DSL on the terminal. 
