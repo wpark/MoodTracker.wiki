@@ -13,16 +13,24 @@ design, implementation, or evaluation as a result?
 ## Description
 The main progress I made this week is parsing. Now, users can write a journal entry on the terminal so that it is taken in as the raw_input, which is parsed using a python parsing package (https://pypi.python.org/pypi/parse#downloads). After the trial and errors, playing around with the parsing package, I modified the syntax of my DSL slightly so that it is easier to be parsed.
 Now, the order of when, what, why, where, rating in the entry matters. So users' input has to look like the following:
+
 `On {when}, I felt {what}, because {why}, at {where}, rated {rating},`
+
 Every component (for when, what, why, where, and rating) has to end with a comma, and the order of the components has to stay as the above. Whether the inputs are in upper case or lower case does not matter. 
 
 Now, when the user inputs the following, for example,
+
 `On Tuesday, I felt relaxed, because I didn't have much homework, at school, rated 7,`
+
 the script successfully parses it and breaks it into components like below.
 when: Tuesday
+
 what: relaxed
+
 why: I didn't have much homework
-where: +school
+
+where: school
+
 rating: 7
 
 
