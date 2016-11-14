@@ -49,8 +49,10 @@ are you evaluating your design and implementation?**
 
 **What questions do you have for your critique partners? How can they best help
 you?**
+
 So far, I don't have any. 
 
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
-I spent about 2.5 hours researching on how to parse in Python, about 5.5 hours on implementing the parser, changing the syntax of the DSL, and so on.
+
+In total, about 8 hours; I spent about 2.5 hours researching on how to parse in Python, about 5.5 hours on implementing the parser, changing the syntax of the DSL, and so on.
