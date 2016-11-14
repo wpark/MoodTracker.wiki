@@ -23,7 +23,8 @@ Now, when the user inputs the following, for example,
 `On Tuesday, I felt relaxed, because I didn't have much homework, at school, rated 7,`
 
 the script successfully parses it and breaks it into components like below.
-when: Tuesday
+
+`when: Tuesday
 
 what: relaxed
 
@@ -31,9 +32,10 @@ why: I didn't have much homework
 
 where: school
 
-rating: 7
+rating: 7`
 
-
+After extracting the components from user's input, a list called `entry_list` is made as `[what, why, where, rating]`. 
+Then, when as the key and `entry_list` as the value will be added to a dictionary called `journal`, which is stored in a text file. This storing is done using Python's **pickle** module.
 
 
 ## Questions
