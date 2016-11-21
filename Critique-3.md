@@ -1,3 +1,7 @@
-Critique by: _replace with your name_
+Critique by: Justin
 
-_replace with critique_
+Based on our discussion in class it seems like you're making good progress, and am on track with the parsing aspect. I agree that it would be optimal for the user to be able to say "when, what, why, where and rating" in whatever order they want as well as have the "where" aspect by optional as users may not think it is particularly relevant or applicable (like if students always stay at college it seems superfluous). 
+
+One way I think this could be done (with no language in mind) is to delimit the input string in terms of the commas, placing each of them in an array/list. Then it could be possible to cycle through the array, using an if/else or switch-case statements to check if the string stored at each element starts with "On" or "I felt" or "because" etc. to determine which component it corresponds to, then storing the responses to each accordingly in an array/list of results. After, if any of these elements in the resulting array/list are empty, the program would simply not display that particular component. 
+
+There is also the potential issue of the user using a comma in the input, but not in the way current iteration of the program uses it to separate the components. There doesn't seem to be a convenient way to sidestep this issue however, but it seems to be easy enough to simply inform the user of this limitation. 
