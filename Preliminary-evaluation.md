@@ -9,6 +9,7 @@ In addition, it would be nice if the user could choose a background color for th
 * Re-visit your evaluation plan from the beginning of the project. Which tools have you used to evaluate the quality of your design? What have you learned from these evaluations? Have you made any significant changes as a result of these tools, the critiques, or user tests?
 * Where did you run into trouble and why? For example, did you come up with some syntax that you found difficult to implement, given your host language choice? Did you want to support multiple features, but you had trouble getting them to play well together?
 * What's left to accomplish before the end of the project?
-1. Sorting the dictionary in chronological order
-2. Allowing users to choose a specific color for each bar of the graph that corresponds to a specific date
+
+ 1. Sorting the dictionary in chronological order
+ 2. Allowing users to choose a specific color for each bar of the graph that corresponds to a specific date
 
