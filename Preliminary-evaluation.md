@@ -1,9 +1,8 @@
 * Describe what you've done to evaluate your design. Have you tried it out on potential users? If so, what did you ask the users to do?
 
 * What works well? What are you particularly pleased with?
-
-Users can input a string such as "3 days ago" and it will be automatically converted into a datetime object. 
-Also, now, the dictionary of entries is stored using pickle and loaded whenever needed successfully.  
+ Users can input a string such as "3 days ago" and it will be automatically converted into a datetime object. 
+ Also, now, the dictionary of entries is stored using pickle and loaded whenever needed successfully.  
 
 * What could be improved? For example, how could the user's experience be better? How might your implementation be simpler or more cohesive?
 
