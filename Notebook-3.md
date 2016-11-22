@@ -5,7 +5,9 @@
  * I also got a feedback that user having to use a comma after every component might not be the best, but it's simple enough that I should just make sure to inform the user beforehand about this limitation. I am planning to write a useful error message that pops up when users accidentally forget to put commas between different components. 
 
 ## Description
-    >>> parseDate.convertDate("today")
+This week, I spent a lot of time researching on Python's datetime and how to convert certain strings into datetime objects. The implemented function, `convertDate`, takes in a string. First, it tries to match the input string to "today", "yesterday" or "previous day" , then "n days ago", then finally see if it matches one of the standard date formats such as an abbreviated month followed by a decimal date without or with year or a decimal month and a date followed or following a year. 
+Below are the outputs for different strings for dates. 
+   >>> parseDate.convertDate("today")
     datetime.date(2016, 11, 21)
     >>> parseDate.convertDate("yesterday")
     datetime.date(2016, 11, 20)
@@ -15,6 +17,16 @@
     datetime.date(2016, 11, 16)
     >>> parseDate.convertDate("previous day")
     datetime.date(2016, 11, 20)
+    >>> parseDate.convertDate("Nov 20")
+    datetime.date(2016, 11, 20)
+    >>> parseDate.convertDate("November 20")
+    datetime.date(2016, 11, 20)
+    >>> parseDate.convertDate("2016 11 20")
+    datetime.date(2016, 11, 20)
+    >>> parseDate.convertDate("11 20 2016")
+    datetime.date(2016, 11, 20)
+
+
 
 ## Questions
 
