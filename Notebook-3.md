@@ -5,7 +5,7 @@
  * I also got a feedback that user having to use a comma after every component might not be the best, but it's simple enough that I should just make sure to inform the user beforehand about this limitation. I am planning to write a useful error message that pops up when users accidentally forget to put commas between different components. 
 
 ## Description
-    `>>> parseDate.convertDate("today")
+    >>> parseDate.convertDate("today")
         datetime.date(2016, 11, 21)
     >>> parseDate.convertDate("yesterday")
         datetime.date(2016, 11, 20)
@@ -14,7 +14,7 @@
     >>> parseDate.convertDate("5 days ago")
         datetime.date(2016, 11, 16)
     >>> parseDate.convertDate("previous day")
-        datetime.date(2016, 11, 20)`
+        datetime.date(2016, 11, 20)
 
 ## Questions
 
