@@ -1,23 +1,20 @@
 # Design notebook entry
 
 ## Last week's critique
-
-**TODO:** Fill in this part with a summary and reflection on the critque you
-received for last week's work. Answer questions such as:  How, specifically, did
-the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
+ * I got a feedback that making the "where" component optional would add to the DSL's expressibility. Because I had to spend too much time on debugging and implementing the functions that convert a string into a datetime object, I didn't get to try out my critique partner's suggestion as to how one might do this. However, I've gone through the documentation of the parser package again and done some research about the Python regular expressions, which turned out to be a little unfruitful. 
+ * I also got a feedback that user having to use a comma after every component might not be the best, but it's simple enough that I should just make sure to inform the user beforehand about this limitation. I am planning to write a useful error message that pops up when users accidentally forget to put commas between different components. 
 
 ## Description
-
-**TODO:** Fill in this part with information about your work this week:
-important design decisions, changes to previous decisions, open questions,
-exciting milestones, preliminary results, etc. Feel free to include images
-(e.g., a sketch of the design or a screenshot of a running program), links to
-code, and any other resources that you think will help clearly convey your
-design process.
+    `>>> parseDate.convertDate("today")
+        datetime.date(2016, 11, 21)
+    >>> parseDate.convertDate("yesterday")
+        datetime.date(2016, 11, 20)
+    >>> parseDate.convertDate("3 days ago")
+        datetime.date(2016, 11, 18)
+    >>> parseDate.convertDate("5 days ago")
+        datetime.date(2016, 11, 16)
+    >>> parseDate.convertDate("previous day")
+        datetime.date(2016, 11, 20)`
 
 ## Questions
 
