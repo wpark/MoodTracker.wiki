@@ -16,11 +16,13 @@
 * Re-visit your evaluation plan from the beginning of the project. Which tools have you used to evaluate the quality of your design? What have you learned from these evaluations? Have you made any significant changes as a result of these tools, the critiques, or user tests?
   
   As a result of user testing done by my critique partners, I have decided to make the "where" component optional. I also got a feedback that, even though most parts of my DSL seem like natural languages, the fact that users have to specify when followed by "on" is awkward; For example, `on Tuesday` sounds fine, but not `on Today` or `on 3 days ago`. 
+  I also conducted self-user testing for the evaluation purpose. From this, I learned that it is quite tiresome that I am asked to enter a journal entry every time I run the script for DSL, even when I just want to see the previously written entries. So I am planning to have the script, when run, ask the user what they want to do (write an entry, viewing previous entries as a list, or viewing the trend of their moods in a graph).
 
 * Where did you run into trouble and why? For example, did you come up with some syntax that you found difficult to implement, given your host language choice? Did you want to support multiple features, but you had trouble getting them to play well together?
 
  1. I am experiencing difficulty trying to sort the dictionary in a chronological order. As of now, the dictionary has datetime objects as keys and lists of other components as its values and arranged in a random order, not even in the order in which the entries were entered. I am struggling trying to understand what's going on behind this. 
  2. Because of the limitations of the parser package I am using, I am having a hard time trying to figure out how to make the "where" component optional. 
+ 3. It turns out that the python graph library I was planning to use previously (plotly) does not offer certain features for free (ex. different colors in a graph). Furthermore, it requires an API key and a password, which may get in the way if multiple users start using the DSL. So now I am trying out another graph library that is entirely for free, which is not that visually satisfying.
 
 * What's left to accomplish before the end of the project?
  1. Sorting the dictionary in chronological order
