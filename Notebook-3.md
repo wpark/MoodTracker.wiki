@@ -27,7 +27,7 @@ Below are the outputs for different strings for dates.
     >>> parseDate.convertDate("11 20 2016")
     datetime.date(2016, 11, 20)
 
-
+Another major part of the DSL I worked on this week was pickling the dictionary of datetimes as the keys and lists of other components as the values. First, I couldn't get the entry to be stored in the dictionary unless there already exists a text file where the entry's going to be. So now, my script is written in such a way that it checks if the text file already exists, and if it doesn't, it makes a new one storing an empty dictionary first. It's handled by `except IOError`. Also, before I was experiencing difficulties because pickle would load only parts of the dictionary, instead of the entire dictionary, whenever I try to call the keys and values already stored in the dictionary. So now, I have the dictionary be updated till it reaches the end of the file (EOFError).
 
 ## Questions
 
@@ -35,8 +35,15 @@ Below are the outputs for different strings for dates.
 you need to make, what implementation issue are you trying to solve, or how
 are you evaluating your design and implementation?**
 
+ * Even after a great amount of researching and playing around with the parser package, I am still struggling trying to make the "where" component optional. Next week, I am planning to try applying the regular expressions in addition to using the parser package. 
+ * I am yet to have the dictionary successfully sorted in a chronological order.
+ * To allow the user more expressibility, I want to let them skip a few spaces such as "3days ago" to mean "3 days ago". But for now, the limitations of regular expressions require users to correctly use spaces.
+ * Lastly, I will have to work on writing useful error messages as well. 
+
 **What questions do you have for your critique partners? How can they best help
 you?**
+ I don't have any questions for now. 
 
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
+ I spent about 10 hours in total; 2 hours researching on the parser package and pickle and 8 hours on debugging and implementation.
