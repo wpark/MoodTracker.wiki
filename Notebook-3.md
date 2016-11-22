@@ -7,6 +7,7 @@
 ## Description
 This week, I spent a lot of time researching on Python's datetime and how to convert certain strings into datetime objects. The implemented function, `convertDate`, takes in a string. First, it tries to match the input string to "today", "yesterday" or "previous day" , then "n days ago", then finally see if it matches one of the standard date formats such as an abbreviated month followed by a decimal date without or with year or a decimal month and a date followed or following a year. 
 Below are the outputs for different strings for dates. 
+
    >>> parseDate.convertDate("today")
     datetime.date(2016, 11, 21)
     >>> parseDate.convertDate("yesterday")
