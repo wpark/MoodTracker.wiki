@@ -14,6 +14,7 @@
    Lastly, some helpful error messages need to be written. For example, I want an error message that says a rating has to be a digit when the user accidentally inputs other types of string in the place of a rating. I would also like an error message that nudges users to check the spelling of the different components of an entry (on, I felt, because, at, rated,)
 
 * Re-visit your evaluation plan from the beginning of the project. Which tools have you used to evaluate the quality of your design? What have you learned from these evaluations? Have you made any significant changes as a result of these tools, the critiques, or user tests?
+  
   As a result of user testing done by my critique partners, I have decided to make the "where" component optional. I also got a feedback that, even though most parts of my DSL seem like natural languages, the fact that users have to specify when followed by "on" is awkward; For example, `on Tuesday` sounds fine, but not `on Today` or `on 3 days ago`. 
 
 * Where did you run into trouble and why? For example, did you come up with some syntax that you found difficult to implement, given your host language choice? Did you want to support multiple features, but you had trouble getting them to play well together?
