@@ -6,15 +6,15 @@
 
 ## Description
     >>> parseDate.convertDate("today")
-        datetime.date(2016, 11, 21)
+    datetime.date(2016, 11, 21)
     >>> parseDate.convertDate("yesterday")
-        datetime.date(2016, 11, 20)
+    datetime.date(2016, 11, 20)
     >>> parseDate.convertDate("3 days ago")
-        datetime.date(2016, 11, 18)
+    datetime.date(2016, 11, 18)
     >>> parseDate.convertDate("5 days ago")
-        datetime.date(2016, 11, 16)
+    datetime.date(2016, 11, 16)
     >>> parseDate.convertDate("previous day")
-        datetime.date(2016, 11, 20)
+    datetime.date(2016, 11, 20)
 
 ## Questions
 
