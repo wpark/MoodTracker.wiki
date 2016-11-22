@@ -42,8 +42,10 @@ are you evaluating your design and implementation?**
 
 **What questions do you have for your critique partners? How can they best help
 you?**
+
  I don't have any questions for now. 
 
 **How much time did you spend on the project this week? If you're working in a
 team, how did you share the labor?**
- I spent about 10 hours in total; 2 hours researching on the parser package and pickle and 8 hours on debugging and implementation.
+ 
+I spent about 10.5 hours in total; 2 hours researching on the parser package and pickle and 8.5 hours on debugging and implementation.
