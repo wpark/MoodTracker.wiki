@@ -2,22 +2,8 @@
 
 ## Last week's critique
 
-**TODO:** Fill in this part with a summary and reflection on the critque you
-received for last week's work. Answer questions such as:  How, specifically, did
-the feedback help improve the project? Did the feedback point out or offer
-something you hadn't considered? Did it help you make a design decision? Was it 
-helpful in addressing the most pressing issues in your project? How will you
-incorporate the feedback into your work? Will you change something about the 
-design, implementation, or evaluation as a result?
-
 ## Description
-
-**TODO:** Fill in this part with information about your work this week:
-important design decisions, changes to previous decisions, open questions,
-exciting milestones, preliminary results, etc. Feel free to include images
-(e.g., a sketch of the design or a screenshot of a running program), links to
-code, and any other resources that you think will help clearly convey your
-design process.
+* The major components of my DSL I have implemented this week include the part that creates a graph from the recorded journal entries, having a dictionary of journal entries sorted in the increasing order of dates, adding a component in an entry that specifies a color for each bar in the graph, and error handling of wrong format of dates and characters for colors. Additionally, I removed the 'where' component, since I got the feedback that it was a little unnecessary. 
 
 ## Questions
 
