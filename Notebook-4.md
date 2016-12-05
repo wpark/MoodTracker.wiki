@@ -4,6 +4,9 @@
 
 ## Description
 * The major components of my DSL I have implemented this week include the part that creates a graph from the recorded journal entries, having a dictionary of journal entries sorted in the increasing order of dates, adding a component in an entry that specifies a color for each bar in the graph, and error handling of wrong format of dates and characters for colors. Additionally, I removed the 'where' component, since I got the feedback that it was a little unnecessary. 
+![](https://github.com/wpark/MoodTracker/blob/master/sample.png)
+
+
 
 ## Questions
 
