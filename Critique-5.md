@@ -1,3 +1,5 @@
-Critique by: _replace with your name_
+Critique by: Justin Chan
 
-_replace with critique_
+From your Notebook entry and our discussion in class it seems like you are almost finished with the implementation aspect of your project, and the additional features are oriented around error-checking, user-intuitiveness and stretch goals. Good job!
+
+I agree that the 'where' component is a little unnecessary; I know as a fact that most days I hang around the same places so it would be unlikely for this to be very relevant. I like that you are trying to allow syntax like "last Thursday" as I think this is a very natural way that users think about time, rather than using dates as input. One thing I commented on in class is the use of characters to correspond to colors, which in my opinion was not as clear as just using the colors themselves (ex: b could be blue or black from a new user's perspective). Anyways, you seem to be in a great position and I'm excited to see and try out the final product!
