@@ -6,6 +6,8 @@ A sample graph is provided below:
 
 ![](https://github.com/wpark/MoodTracker/blob/master/sample.png)
 
+Using this simple DSL, users will be able to log a simple journal entry with ease and speed, in addition to being able to retrieving their previous entries in a list mode or a graph mode. If they choose to see the trend of their moods in a graph, they will see on the bottom left  The syntax of this DSL looks a lot like natural languages.
+
 Language design details: Give a high-level overview of your language's design. Be sure to answer the following questions:
 
 How does a user write programs in your language (e.g., do they type in commands, use a visual/graphical tool, speak, etc.)?
