@@ -2,9 +2,24 @@ Name: Woky (Won Kyoung) Park
 
 MoodTracker is a Domain-Specific Language that users can use to log simple journal entries, describing their overall mood of the day (what), the reason behind it (why), rate the mood (rating), and choose a color for the specific bar that corresponds to the entry in the bar graph (color), in addition to specifying the date that corresponds to the entry. The graph will be generated from previously entered journals with the ratings as data points. 
 
-A sample graph is provided below:
+A sample graph would look like the image below when the input looks like:
+
+`On Nov 11, I felt nothing, because nothingnothing, rating 4.5, color g,`
+
+`On December 12, i felt good, because i went shopping, rating 7.5, color b,`
+
+`On 12/02, i felt happy, because i drank hot cocoa, rating 8, color nc,`
+
+`On Dec 6 2016, I felt this, because something happened, rating 4, color r,`
+
+`on 16 12 7, I felt okay, because nothing happened, rating 5, color m,`
+
+`on today, i felt good, because i didn't have any classes, rating 8, color c,`
+
 
 ![](https://github.com/wpark/MoodTracker/blob/master/sample.png)
+
+
 
 Using this simple DSL, users will be able to log a simple journal entry with ease and speed, in addition to being able to retrieving their previous entries in a list mode or a graph mode. If they choose to see the trend of their moods in a graph, they will have the option of saving the graph as an image on their computer by clicking on the save icon on the bottom left of the graph.
 
@@ -55,7 +70,7 @@ Each journal entry is consisted of the components of when, what, why, rating, an
 
   Lastly, users also have the option of, in the place of date, saying n days ago, where n is an integer between 1 and 30.
 
-  This computation of dates is done in the file "parseDate.py". Below shows the examples of date conversions. 
+  This computation of dates is done in the file "parseDate.py". Below shows the examples of the date conversions. 
 
   `parseDate.convertDate("nov 11")`
 
