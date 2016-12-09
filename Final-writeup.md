@@ -47,14 +47,57 @@ Each journal entry is consisted of the components of when, what, why, rating, an
 
   12 04 14, 12-04-14, 12/04/14, 12 04 2014, 12-04-2014, 12/04/2014, 2014 12 04, 2014-12-04, 2014/12/04, December 12 2014, Dec 12 2014, 14 12 04, 14-12-04, 14/12/04, Dec 12 14, December 12 14
 
-Users also have a choice of not specifying the year. Then, the year for the entry will automatically be set to the current year.
+  Users also have a choice of not specifying the year. Then, the year for the entry will automatically be set to the current year.
 
-In addition, date can be entered as one of the following and it will be automatically converted into a Python datetime object that corresponds to the date:
+  In addition, date can be entered as one of the following and it will be automatically converted into a Python datetime object that corresponds to the date:
 
-today, yesterday, previous day, a day ago
+  today, yesterday, previous day, a day ago
 
-Lastly, users also have the option of, in the place of date, saying n days ago, where n is an integer between 1 and 30.
+  Lastly, users also have the option of, in the place of date, saying n days ago, where n is an integer between 1 and 30.
 
+  This computation of dates is done in the file "parseDate.py". Below shows the examples of date conversions. 
+
+  > parseDate.convertDate("nov 11")
+
+  > datetime.date(2016, 11, 11)
+
+  > parseDate.convertDate("nov 11 2016")
+
+  > datetime.date(2016, 11, 11)
+
+  > parseDate.convertDate("november 11 2016")
+
+  > datetime.date(2016, 11, 11)
+
+  > parseDate.convertDate("11 11 2016")
+ 
+  > datetime.date(2016, 11, 11)
+
+  > parseDate.convertDate("11 11")
+
+  > datetime.date(2016, 11, 11)
+
+  > parseDate.convertDate("11 11 16")
+
+  > datetime.date(2016, 11, 11)
+
+  >  parseDate.convertDate("11/11")
+
+  > datetime.date(2016, 11, 11)
+>>> parseDate.convertDate("11-11")
+datetime.date(2016, 11, 11)
+>>> parseDate.convertDate("3 days ago")
+datetime.date(2016, 12, 6)
+>>> parseDate.convertDate("today")
+datetime.date(2016, 12, 9)
+>>> parseDate.convertDate("yesterday")
+datetime.date(2016, 12, 8)
+>>> parseDate.convertDate("yesterday")
+datetime.date(2016, 12, 8)
+>>> 
+>>> parseDate.convertDate("previous day")
+datetime.date(2016, 12, 8)
+  
 
 
 How does the syntax of your language help users write programmers more easily than the syntax of a general-purpose language?
