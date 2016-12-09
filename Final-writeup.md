@@ -59,9 +59,9 @@ Each journal entry is consisted of the components of when, what, why, rating, an
 
   `parseDate.convertDate("nov 11")`
 
-  > datetime.date(2016, 11, 11)
+  > `datetime.date(2016, 11, 11)`
 
-  parseDate.convertDate("nov 11 2016")
+  `parseDate.convertDate("nov 11 2016")`
 
   > datetime.date(2016, 11, 11)
 
