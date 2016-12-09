@@ -4,7 +4,7 @@ MoodTracker is a Domain-Specific Language that users can use to log simple journ
 
 Using this simple DSL, users will be able to log a simple journal entry with ease and speed, in addition to being able to retrieving their previous entries in a list mode or a graph mode. If they choose to see the trend of their moods in a graph, they will have the option of saving the graph as an image on their computer by clicking on the save icon on the bottom left of the graph.
 
-A user will be able to use MoodTracker in Terminal or other command line interpreter available on their computer. 
+To us MoodTracker, the user will have to open Terminal or other command line interpreter available on their computer. 
 (Please read README.md to get more detailed instructions.)
 It is assumed that Python 2 is already installed on the user' computer.
 
