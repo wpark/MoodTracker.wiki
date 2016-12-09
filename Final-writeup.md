@@ -139,11 +139,13 @@ What is the basic computation that your language performs (i.e., what is the com
 
 What are the basic data structures in your DSL, if any? How does a the user create and manipulate data?
 
-* Each journal entry is added to the OrderedDict from Python's collections. So the users do not have to worry about entering the journals in a chronological order. The dictionary will be automatically sorted in a chronological order, once the user has written an entry.
+* Each journal entry is added to an OrderedDict from Python's collections. So the users do not have to worry about entering the journals in a chronological order. The dictionary will be automatically sorted in a chronological order, once the user has written an entry.
 
   Key:
 
   Value:
+
+  example:
 
 
 What are the basic control structures in your DSL, if any? How does the user specify or manipulate control flow?
