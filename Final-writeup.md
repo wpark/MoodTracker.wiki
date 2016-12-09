@@ -59,44 +59,51 @@ Each journal entry is consisted of the components of when, what, why, rating, an
 
   `parseDate.convertDate("nov 11")`
 
-  > `datetime.date(2016, 11, 11)`
+  > datetime.date(2016, 11, 11)
 
   `parseDate.convertDate("nov 11 2016")`
 
   > datetime.date(2016, 11, 11)
 
-  parseDate.convertDate("november 11 2016")
+  `parseDate.convertDate("november 11 2016")`
 
   > datetime.date(2016, 11, 11)
 
-  > parseDate.convertDate("11 11 2016")
+  `parseDate.convertDate("11 11 2016")`
  
   > datetime.date(2016, 11, 11)
 
-  > parseDate.convertDate("11 11")
+  `parseDate.convertDate("11 11")`
 
   > datetime.date(2016, 11, 11)
 
-  > parseDate.convertDate("11 11 16")
+  `parseDate.convertDate("11 11 16")`
 
   > datetime.date(2016, 11, 11)
 
-  >  parseDate.convertDate("11/11")
+  `parseDate.convertDate("11/11")`
 
   > datetime.date(2016, 11, 11)
->>> parseDate.convertDate("11-11")
-datetime.date(2016, 11, 11)
->>> parseDate.convertDate("3 days ago")
-datetime.date(2016, 12, 6)
->>> parseDate.convertDate("today")
-datetime.date(2016, 12, 9)
->>> parseDate.convertDate("yesterday")
-datetime.date(2016, 12, 8)
->>> parseDate.convertDate("yesterday")
-datetime.date(2016, 12, 8)
->>> 
->>> parseDate.convertDate("previous day")
-datetime.date(2016, 12, 8)
+
+  `parseDate.convertDate("11-11")`
+
+  > datetime.date(2016, 11, 11)
+
+  `parseDate.convertDate("3 days ago")`
+
+  > datetime.date(2016, 12, 6)
+
+  `parseDate.convertDate("today")`
+
+  > datetime.date(2016, 12, 9)
+
+  `parseDate.convertDate("yesterday")`
+
+  > datetime.date(2016, 12, 8)
+
+  `parseDate.convertDate("previous day")`
+
+  > datetime.date(2016, 12, 8)
   
 
 
