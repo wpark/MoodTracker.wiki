@@ -138,11 +138,13 @@ With the same set of inputs, the list mode will show the following:
 What is the basic computation that your language performs (i.e., what is the computational model)?
 
 What are the basic data structures in your DSL, if any? How does a the user create and manipulate data?
+
 * Each journal entry is added to the OrderedDict from Python's collections. So the users do not have to worry about entering the journals in a chronological order. The dictionary will be automatically sorted in a chronological order, once the user has written an entry.
 
-Key:
+  Key:
 
-Value:
+  Value:
+
 
 What are the basic control structures in your DSL, if any? How does the user specify or manipulate control flow?
 
@@ -174,7 +176,6 @@ Execution: How did you implement the computational model? Describe the structure
 
 Note: Your language implementation overview can serve as a good first draft of language implementation section.
 
-Evaluation: Provide some analysis of the work you did. In particular:
 
 How "DSL-y" is your language? How close or far away is it from a general- purpose language?
 
