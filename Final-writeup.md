@@ -21,23 +21,22 @@ Once they successfully run the python script, main.py, they will be prompted wit
 
 The text menu should look as the following.
 
-1. Write a journal entry
+> 1. Write a journal entry
 
-2. Graph to see the trend of your moods from previous entries
+> 2. Graph to see the trend of your moods from previous entries
 
-3. List to see your previous entries
+> 3. List to see your previous entries
 
-4. Exit
+> 4. Exit
 
 If they choose option 1, they will be prompted with the following message that has been written to guide the users through the rules and syntax of the DSL.
 
 > Follow the rules laid out below to write your journal.
   
-  On {date}, I felt {what}, because {reason}, rated {number for rating}, color {character},
+> On {date}, I felt {what}, because {reason}, rated {number for rating}, color {character},
   
-  And the characters you can enter to choose a color for a bar in the graph are the following:
-  
-  b = blue, g = green, r = red, c = cyan, m = magenta, y = yellow, k = black, nc = default
+> And the characters you can enter to choose a color for a bar in the graph are the following: 
+> b = blue, g = green, r = red, c = cyan, m = magenta, y = yellow, k = black, nc = default
 
 
 How does the syntax of your language help users write programmers more easily than the syntax of a general-purpose language?
