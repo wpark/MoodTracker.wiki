@@ -57,15 +57,15 @@ Each journal entry is consisted of the components of when, what, why, rating, an
 
   This computation of dates is done in the file "parseDate.py". Below shows the examples of date conversions. 
 
-  > parseDate.convertDate("nov 11")
+  `parseDate.convertDate("nov 11")`
 
   > datetime.date(2016, 11, 11)
 
-  > parseDate.convertDate("nov 11 2016")
+  parseDate.convertDate("nov 11 2016")
 
   > datetime.date(2016, 11, 11)
 
-  > parseDate.convertDate("november 11 2016")
+  parseDate.convertDate("november 11 2016")
 
   > datetime.date(2016, 11, 11)
 
