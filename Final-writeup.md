@@ -102,7 +102,8 @@ Each journal entry is consisted of the components of when, what, why, rating, an
   > datetime.date(2016, 12, 8)
   
 
-A sample graph would look like the image below when the input looks like this:
+
+A sample graph would look like the image below when the inputs for 6 entries look like this:
 
 `On Nov 11, I felt nothing, because nothingnothing, rating 4.5, color g,`
 
@@ -118,6 +119,10 @@ A sample graph would look like the image below when the input looks like this:
 
 
 ![](https://github.com/wpark/MoodTracker/blob/master/sample.png)
+
+With the sample inputs, the list mode will show the following:
+
+![](https://github.com/wpark/MoodTracker/blob/master/sampleList.png)
 
 
 
