@@ -31,7 +31,7 @@ The text menu should look as the following.
 
 If they choose option 1, they will be prompted with the following message that has been written to guide the users through the rules and syntax of the DSL.
 
-  Follow the rules laid out below to write your journal.
+> Follow the rules laid out below to write your journal.
   
   On {date}, I felt {what}, because {reason}, rated {number for rating}, color {character},
   
