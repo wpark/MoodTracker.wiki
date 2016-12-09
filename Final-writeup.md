@@ -138,6 +138,11 @@ With the same set of inputs, the list mode will show the following:
 What is the basic computation that your language performs (i.e., what is the computational model)?
 
 What are the basic data structures in your DSL, if any? How does a the user create and manipulate data?
+* Each journal entry is added to the OrderedDict from Python's collections. So the users do not have to worry about entering the journals in a chronological order. The dictionary will be automatically sorted in a chronological order, once the user has written an entry.
+
+Key:
+
+Value:
 
 What are the basic control structures in your DSL, if any? How does the user specify or manipulate control flow?
 
@@ -157,7 +162,6 @@ Language implementation: Describe your implementation. In particular, answer the
 
 What host language did you use (i.e., in what language did you implement your DSL)? Why did you choose this host language (i.e., why is it well-suited for your language design)?
 
-Is yours an external or an internal DSL (or some combination thereof)? Why is that the right design?
 
 * MoodTracker has been designed specifically as an external DSL, so that users even without any programming background can use it, without having to learn any general-purpose languages, including the host language, Python.  
 
