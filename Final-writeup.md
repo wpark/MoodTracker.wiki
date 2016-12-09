@@ -6,16 +6,18 @@ A sample graph is provided below:
 
 ![](https://github.com/wpark/MoodTracker/blob/master/sample.png)
 
-Using this simple DSL, users will be able to log a simple journal entry with ease and speed, in addition to being able to retrieving their previous entries in a list mode or a graph mode. If they choose to see the trend of their moods in a graph, they will see on the bottom left  The syntax of this DSL looks a lot like natural languages.
+Using this simple DSL, users will be able to log a simple journal entry with ease and speed, in addition to being able to retrieving their previous entries in a list mode or a graph mode. If they choose to see the trend of their moods in a graph, they will have the option of saving the graph as an image on their computer by clicking on the save icon on the bottom left of the graph.
 
-Language design details: Give a high-level overview of your language's design. Be sure to answer the following questions:
+The syntax of this DSL looks a lot like natural languages, which contributes to the convenience for the users.
+An example entry would be:
 
-How does a user write programs in your language (e.g., do they type in commands, use a visual/graphical tool, speak, etc.)?
-User will be able to use MoodTracker in Terminal or other command line interpreter available on their computer. 
+**On** Dec 1, **I felt** happy, **because** I drank hot cocoa, **rated** 9, **color** r, 
+
+A user will be able to use MoodTracker in Terminal or other command line interpreter available on their computer. 
 (Please read README.md to get more detailed instructions.)
 It is assumed that Python 2 is already installed on the user' computer.
 
-Once they successfully run the python script (main.py), they will be prompted with a text menu with options of things they can do using this DSL.
+Once they successfully run the python script, main.py, they will be prompted with a text menu with options of things they can do using this DSL.
 
 The text menu should look as the following.
 
@@ -26,6 +28,16 @@ The text menu should look as the following.
 3. List to see your previous entries
 
 4. Exit
+
+If they choose option 1, they will be prompted with the following message that has been written to guide the users through the rules and syntax of the DSL.
+
+  Follow the rules laid out below to write your journal.
+  
+  On {date}, I felt {what}, because {reason}, rated {number for rating}, color {character},
+  
+  And the characters you can enter to choose a color for a bar in the graph are the following:
+  
+  b = blue, g = green, r = red, c = cyan, m = magenta, y = yellow, k = black, nc = default
 
 
 How does the syntax of your language help users write programmers more easily than the syntax of a general-purpose language?
