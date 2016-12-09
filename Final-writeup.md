@@ -1,15 +1,31 @@
-
-Introduction: Describe your domain and motivate the need for a DSL (i.e., how could domain-experts use and benefit from a DSL?). What is the essence of your language, and why is it a good language for this domain?
+Name: Woky (Won Kyoung) Park
 
 MoodTracker is a Domain-Specific Language that users can use to log simple journal entries, describing their overall mood of the day (what), the reason behind it (why), rate the mood (rating), and choose a color for the specific bar that corresponds to the entry in the bar graph (color), in addition to specifying the date that corresponds to the entry. The graph will be generated from previously entered journals with the ratings as data points. 
 
-A sample of the graph is provided below:
+A sample graph is provided below:
 
 ![](https://github.com/wpark/MoodTracker/blob/master/sample.png)
 
 Language design details: Give a high-level overview of your language's design. Be sure to answer the following questions:
 
 How does a user write programs in your language (e.g., do they type in commands, use a visual/graphical tool, speak, etc.)?
+User will be able to use MoodTracker in Terminal or other command line interpreter available on their computer. 
+(Please read README.md to get more detailed instructions.)
+It is assumed that Python 2 is already installed on the user' computer.
+
+Once they successfully run the python script (main.py), they will be prompted with a text menu with options of things they can do using this DSL.
+
+The text menu should look as the following.
+
+1. Write a journal entry
+
+2. Graph to see the trend of your moods from previous entries
+
+3. List to see your previous entries
+
+4. Exit
+
+
 How does the syntax of your language help users write programmers more easily than the syntax of a general-purpose language?
 What is the basic computation that your language performs (i.e., what is the computational model)?
 What are the basic data structures in your DSL, if any? How does a the user create and manipulate data?
