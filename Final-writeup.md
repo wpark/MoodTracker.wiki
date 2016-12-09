@@ -8,11 +8,6 @@ A sample graph is provided below:
 
 Using this simple DSL, users will be able to log a simple journal entry with ease and speed, in addition to being able to retrieving their previous entries in a list mode or a graph mode. If they choose to see the trend of their moods in a graph, they will have the option of saving the graph as an image on their computer by clicking on the save icon on the bottom left of the graph.
 
-The syntax of this DSL looks a lot like natural languages, which contributes to the convenience for the users.
-An example entry would be:
-
-> **On** Dec 1, **I felt** happy, **because** I drank hot cocoa, **rated** 9, **color** r,
-
 A user will be able to use MoodTracker in Terminal or other command line interpreter available on their computer. 
 (Please read README.md to get more detailed instructions.)
 It is assumed that Python 2 is already installed on the user' computer.
@@ -38,6 +33,28 @@ If they choose option 1, they will be prompted with the following message that h
 > And the characters you can enter to choose a color for a bar in the graph are the following:
  
 > b = blue, g = green, r = red, c = cyan, m = magenta, y = yellow, k = black, nc = default
+
+
+As seen in the above, the syntax of this DSL looks a lot like natural languages, which contributes to the convenience for the users.
+
+An example entry would be:
+
+> **On** Dec 1, **I felt** happy, **because** I drank hot cocoa, **rated** 9, **color** r,
+
+Each journal entry is consisted of the components of when, what, why, rating, and color. 
+
+* In the place of date, users can enter it in one of the formats below. For example, to say Dec 12th 2014, they can write:
+
+  12 04 14, 12-04-14, 12/04/14, 12 04 2014, 12-04-2014, 12/04/2014, 2014 12 04, 2014-12-04, 2014/12/04, December 12 2014, Dec 12 2014, 14 12 04, 14-12-04, 14/12/04, Dec 12 14, December 12 14
+
+Users also have a choice of not specifying the year. Then, the year for the entry will automatically be set to the current year.
+
+In addition, date can be entered as one of the following and it will be automatically converted into a Python datetime object that corresponds to the date:
+
+today, yesterday, previous day, a day ago
+
+Lastly, users also have the option of, in the place of date, saying n days ago, where n is an integer between 1 and 30.
+
 
 
 How does the syntax of your language help users write programmers more easily than the syntax of a general-purpose language?
