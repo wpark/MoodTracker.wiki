@@ -11,7 +11,7 @@ Using this simple DSL, users will be able to log a simple journal entry with eas
 The syntax of this DSL looks a lot like natural languages, which contributes to the convenience for the users.
 An example entry would be:
 
-**On** Dec 1, **I felt** happy, **because** I drank hot cocoa, **rated** 9, **color** r, 
+`**On** Dec 1, **I felt** happy, **because** I drank hot cocoa, **rated** 9, **color** r,`
 
 A user will be able to use MoodTracker in Terminal or other command line interpreter available on their computer. 
 (Please read README.md to get more detailed instructions.)
@@ -35,7 +35,8 @@ If they choose option 1, they will be prompted with the following message that h
   
 > On {date}, I felt {what}, because {reason}, rated {number for rating}, color {character},
   
-> And the characters you can enter to choose a color for a bar in the graph are the following: 
+> And the characters you can enter to choose a color for a bar in the graph are the following:
+ 
 > b = blue, g = green, r = red, c = cyan, m = magenta, y = yellow, k = black, nc = default
 
 
