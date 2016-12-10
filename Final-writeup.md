@@ -134,10 +134,6 @@ With the same set of inputs, the list mode will show the following:
   When they enter "nc" in the place of color, they are setting the bar color to the default color, which is Magic mint (#AAF0D1).
 
 
-
-What is the basic computation that your language performs (i.e., what is the computational model)?
-
-
 * Each journal entry is added to an OrderedDict from Python's collections. So the users do not have to worry about entering the journals in a chronological order. The dictionary will be automatically sorted in a chronological order, once the user has written an entry. The keys of this sorted dictionary are the Python's datetime object, while the values are the lists of entry components as strings, [what, why, rating, color]. 
 Following is an example of what the sorted dictionary looks like when it's of the same 6 input entries from above.
 
@@ -163,10 +159,13 @@ However, to make sure that that users write the entry in the right syntax and ru
 
  
 
+What is the basic computation that your language performs (i.e., what is the computational model)?
 
 What are the basic control structures in your DSL, if any? How does the user specify or manipulate control flow?
 
-What kind(s) of input does a program in your DSL require? What kind(s) of output does a program produce?
+* As explained above, the input to the program in MoodTracker is a long string, that should look a lot like a sentence in the natural language. This string has to be in a certain syntax, which is in the form of `On ____, I felt ____, because _____, rated _____, color _____,`. The letters can be upper or lower cased.This single string is taken in as an input. 
+  Output can be in two different forms, depending on which option the users choose from the menu. If they choose 2, the graph mode, they are provided with a graph that shows the trend of the users' moods, therefore, helping them track their well-being easily. The other option of output is the listmode, where users can see their previous entries. Each entry in the list shows the components of what, why, and the rating. And each entry is numbered, so that users can see very easily how many journal entires they have written. Please see the images provided above for a sample graph and a sample list. 
+
 
 What tool support (e.g., error-checking, development environments) does your project provide?
 
