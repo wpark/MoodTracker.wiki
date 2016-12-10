@@ -203,8 +203,7 @@ However, to make sure that that users write the entry in the right syntax and ru
 
      So main.py can be considered to act mainly in the back-end but have a little operating in the front-end as well. 
 
-  2. parseDate.py
-     parseDate.py's main purpose is to convert a input string into a Python datetime object. It is consisted of 3 functions: convertDate(string), n_days(string), and date(string). convertDate(string) check if the input string says "today", "yesterday", "previous day", or "a day ago", and converts it into a datetime object correspondingly. If the string is not one of those, it then checks if it is "n days ago", where n is an integer between 1 and 30. If it is, the function n_days(string) is called. If not, it goes to the else statemet, which calls the function date(string).
+  2. parseDate.py's main purpose is to convert a input string into a Python datetime object. It is consisted of 3 functions: convertDate(string), n_days(string), and date(string). convertDate(string) check if the input string says "today", "yesterday", "previous day", or "a day ago", and converts it into a datetime object correspondingly. If the string is not one of those, it then checks if it is "n days ago", where n is an integer between 1 and 30. If it is, the function n_days(string) is called. If not, it goes to the else statemet, which calls the function date(string).
 
      date(string) sees if the string matches any of the conventional date formats. (See the beginning of this document for more information). If the input string does not match any of these, the function returns None. 
 
