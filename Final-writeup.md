@@ -122,7 +122,7 @@ A sample graph would look like the image below when the inputs for 6 entries loo
 
 With the same set of inputs, the list mode will show the following:
 
-![0.75](https://github.com/wpark/MoodTracker/blob/master/sampleList.png)
+![0.4](https://github.com/wpark/MoodTracker/blob/master/sampleList.png)
 
 
 * As seen in the instructions that pop up when the user chooses option 1 from the menu, users are to enter character(s) in each entry to specify a color of the bar that corresponds to that particular entry in the graph. 
