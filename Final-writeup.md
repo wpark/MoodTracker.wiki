@@ -164,6 +164,7 @@ What is the basic computation that your language performs (i.e., what is the com
 What are the basic control structures in your DSL, if any? How does the user specify or manipulate control flow?
 
 * As explained above, the input to the program in MoodTracker is a long string, that should look a lot like a sentence in the natural language. This string has to be in a certain syntax, which is in the form of `On ____, I felt ____, because _____, rated _____, color _____,`. The letters can be upper or lower cased.This single string is taken in as an input. 
+  
   Output can be in two different forms, depending on which option the users choose from the menu. If they choose 2, the graph mode, they are provided with a graph that shows the trend of the users' moods, therefore, helping them track their well-being easily. The other option of output is the listmode, where users can see their previous entries. Each entry in the list shows the components of what, why, and the rating. And each entry is numbered, so that users can see very easily how many journal entires they have written. Please see the images provided above for a sample graph and a sample list. 
 
 
@@ -185,6 +186,28 @@ Language implementation: Describe your implementation. In particular, answer the
 
 Provide an overview of the architecture of your language: front, middle, and back-end, along with any technologies used to implement these components.
 "Parsing": How does your DSL take a user program and turn it into something that can be executed? How do the data and control structures of your DSL connect to the underlying semantic model?
+
+* MoodTracker is composed of 3 Python files: main.py, parseDate.py, and view.py
+
+  1. main.py is the the file that asks for and takes an input from the user. 
+     
+     It has a function called "is_number(s)" which takes in a string s. It takes the input string that the user has entered in the place of rating, and return True if it's a float. 
+  
+     main.py also has a function called "startEntry()", which takes in no input. It first asks the user for a raw_input in the form of a string.Then, using the parsing package(https://github.com/r1chardj0n3s/parse), it parses the string input to fetch different parts of the string as components of an entry: when, what, why, rating, and color. The components of what, why, rating, and color are put into a list, while when_date is passed into a function called "convertDate(string)" from parseDate.py. In the return statement of startEntry(), the function errorHandling(list, datetime, string) is called. The explanation of this function has been provided above. 
+
+     This is a part of the code for the function startEntry() to show how parsing is done:
+     
+     `when = parse("On {when}, I felt {what}, because {why}, rated {rating}, color {color},", entry).named['when']`
+     `what = parse("On {when}, I felt {what}, because {why}, rated {rating}, color {color},", entry).named['what']`
+      
+      And below is an additional example to show how parsing would work with a certain input:
+      > >>> import parse      
+      > >>> entry = 'on yesterday, i felt good, because i slept a lot, rated 8, color y,'
+      > >>> print when = parse.parse("on {when}, i felt {what}, because {why}, rated {rating}, color {color},", entry).named['when']
+      > yesterday
+      
+     
+
 
 Intermediate representation: What data structure(s) in the host language do you use to represent a program in your DSL?
 
