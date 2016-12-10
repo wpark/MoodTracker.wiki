@@ -134,7 +134,7 @@ With the same set of inputs, the list mode will show the following:
   When they enter "nc" in the place of color, they are setting the bar color to the default color, which is Magic mint (#AAF0D1).
 
 
-* Each journal entry is added to an OrderedDict from Python's collections. So the users do not have to worry about entering the journals in a chronological order. The dictionary will be automatically sorted in a chronological order, once the user has written an entry. The keys of this sorted dictionary are the Python's datetime object, while the values are the lists of entry components as strings, [what, why, rating, color]. 
+* Each journal entry is added to an OrderedDict from Python's collections. So the users do not have to worry about entering the journals in the chronological order. The dictionary will be automatically sorted in the chronological order, once the user has written an entry. The keys of this sorted dictionary are the Python's datetime object, while the values are the lists of entry components as strings, [what, why, rating, color]. 
 Following is an example of what the sorted dictionary looks like when it's of the same 6 input entries from above.
 
   > OrderedDict([(datetime.date(2016, 11, 11), ['nothing', 'nothingnothing', '4.5', 'g']), (datetime.date(2016, 12, 1), ['good', 'i went shopping', '7.5', 'c']), (datetime.date(2016, 12, 2), ['happy', 'i drank hot cocoa', '8', 'nc']), (datetime.date(2016, 12, 6), ['this', 'something happened', '4', 'r']), (datetime.date(2016, 12, 7), ['okay', 'nothing happened', '5', 'm']), (datetime.date(2016, 12, 8), ['good', "i didn't have any classes", '8', 'y'])])
@@ -155,7 +155,7 @@ However, to make sure that that users write the entry in the right syntax and ru
   > Error: Please make sure the character(s) you entered for color is one of the below. 
   > b, g, r, c, m, y, k, w, nc
 
-  If there are no errors detected, errorHandling() calls another function called "add_entry()" that adds the input entry to the ordered dictionary, and store the updated dictionary using pickle in a textfile called journal.txt. 
+  If there are no errors detected, errorHandling() calls another function called "add_entry()" that adds the input entry to the ordered dictionary, sort the updated dictionary in the chronological order, and then store the sorted dictionary(OrderedDict) using pickle in a textfile called journal.txt. 
 
  
 
@@ -210,9 +210,9 @@ Provide an overview of the architecture of your language: front, middle, and bac
       
       > yesterday
       
-      When the input has the right format of the date, a number as the rating, and right character(s) for color, errorHandling(list, datetime, string) calls a function called add_entry(list, datetime). Then, add_entry loads the dictionary of previously written entries using pickle, update the dictionary with a new key (datetime) and a new value ([what, why, rating, color), sort the dictionary in a chronological order, and store the sorted OrderedDict back in the textfile using pickle. 
+      When the input has the right format of the date, a number as the rating, and right character(s) for color, errorHandling(list, datetime, string) calls a function called add_entry(list, datetime). Then, add_entry loads the dictionary of previously written entries using pickle, update the dictionary with a new key (datetime) and a new value ([what, why, rating, color), sort the dictionary in the chronological order, and store the sorted OrderedDict back in the textfile using pickle. 
 
-     The sample process of loading and sorting the dictionary is done in the functions createGraph() and createList(). Thye load the dictionary of entries, sort them in a chronological order, and each call a function from view.py, drawGraph(dictionary) and listmode(dictionary).
+     The sample process of loading and sorting the dictionary is done in the functions createGraph() and createList(). Thye load the dictionary of entries, sort them in the chronological order, and each call a function from view.py, drawGraph(dictionary) and listmode(dictionary).
 
      Lastly, main.py contains a few lines of code that print and operate the text menu for the users and call functions corresponding to what the users choose. 
 
@@ -229,8 +229,8 @@ Provide an overview of the architecture of your language: front, middle, and bac
 
      drawGraph(dictionary) uses the API of matplotlib.pyplot to plot a bar graph. It takes in a sorted dictionary of entries, and puts all the ratings into a tuple for the y-axis. For the x-axis, the function takes all the dates from the keys of the dictionary and put them into a duple. So the graph has 0 to 10 on the y-axis to record ratings and the x-axis the dates in the form of month(number)-day-year.
 
+     listmode(dictionary) simply iterates through the sorted dictionary and prints out one entry at a time. 
 
-Intermediate representation: What data structure(s) in the host language do you use to represent a program in your DSL?
 
 Execution: How did you implement the computational model? Describe the structure of your code and any special programming techniques you used to implement your language. In particular, how do the semantics of your host language differ from the semantics of your DSL?
 
