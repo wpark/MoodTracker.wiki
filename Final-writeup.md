@@ -140,17 +140,30 @@ What is the basic computation that your language performs (i.e., what is the com
 What are the basic data structures in your DSL, if any? How does a the user create and manipulate data?
 
 * Each journal entry is added to an OrderedDict from Python's collections. So the users do not have to worry about entering the journals in a chronological order. The dictionary will be automatically sorted in a chronological order, once the user has written an entry. The keys of this sorted dictionary are the Python's datetime object, while the values are the lists of entry components as strings, [what, why, rating, color]. 
-Following is an example of the sorted dictionary of journal entries.
+Following is an example of what the sorted dictionary looks like when it's of the same 6 input entries from above.
 
-> OrderedDict([(datetime.date(2016, 11, 11), ['nothing', 'nothingnothing', '4.5', 'g']), (datetime.date(2016, 12, 1), ['good', 'i went shopping', '7.5', 'c']), (datetime.date(2016, 12, 2), ['happy', 'i drank hot cocoa', '8', 'nc']), (datetime.date(2016, 12, 6), ['this', 'something happened', '4', 'r']), (datetime.date(2016, 12, 7), ['okay', 'nothing happened', '5', 'm']), (datetime.date(2016, 12, 8), ['good', "i didn't have any classes", '8', 'y'])])
-OrderedDict([(datetime.date(2016, 11, 11), ['nothing', 'nothingnothing', '4.5', 'g']), (datetime.date(2016, 12, 1), ['good', 'i went shopping', '7.5', 'c']), (datetime.date(2016, 12, 2), ['happy', 'i drank hot cocoa', '8', 'nc']), (datetime.date(2016, 12, 6), ['this', 'something happened', '4', 'r']), (datetime.date(2016, 12, 7), ['okay', 'nothing happened', '5', 'm']), (datetime.date(2016, 12, 8), ['good', "i didn't have any classes", '8', 'y'])])
+  > OrderedDict([(datetime.date(2016, 11, 11), ['nothing', 'nothingnothing', '4.5', 'g']), (datetime.date(2016, 12, 1), ['good', 'i went shopping', '7.5', 'c']), (datetime.date(2016, 12, 2), ['happy', 'i drank hot cocoa', '8', 'nc']), (datetime.date(2016, 12, 6), ['this', 'something happened', '4', 'r']), (datetime.date(2016, 12, 7), ['okay', 'nothing happened', '5', 'm']), (datetime.date(2016, 12, 8), ['good', "i didn't have any classes", '8', 'y'])])
+
+  For now, due to the time constraint, I have not implemented this DSL in such a way that users would be able to make changes in the entries they already wrote. So once an entry is added to the dictionary, it can't be changed. 
+However, to make sure that that users write the entry in the right syntax and rules, there exist helpful error messages.
+
+* When the user chooses the option 1 to create an entry, the function called "errorHandling()" is called and it takes in a list of strings ([what, why, rating, color]), a datetime object (when), and a string (characters for color). 
+
+  When the string inputted for when is passed onto the function "convertDate()" from parseDate.py and it's not in the format that is recognized, it returns None. So the function errorHandling() checks if the input datetime object is None, and if it is, it prints "Error: Please check if the date is in a right format.". Then, the user will be prompted with the text menu again. No entry has been added to the dictionary. 
+
+  Then, errorHandling() checks if the input string received in the place of rating is a number. It can be any number, including decimals, between 0 and 10. If the string isn't a number, it prints "Error: Please check if the rating is a number." and the user will be prompted with the text menu. No entry has been added to the dictionary. 
+
+  Lastly, errorHandling() also checks if the input character(s) received in the place of color is, in fact, one of the characters available ('b','g','r','c','m','y','k','nc'). If it isn't, the user will be prompted with the text menu, with this error message, and no entry has been added to the dictionary: 
+
+  > Error: Please make sure the chracter(s) you entered for color is one of the below. 
+  > b, g, r, c, m, y, k, w, nc
+
+ 
 
 
 What are the basic control structures in your DSL, if any? How does the user specify or manipulate control flow?
 
 What kind(s) of input does a program in your DSL require? What kind(s) of output does a program produce?
-
-Error handling: How can programs go wrong, and how does your language communicate those errors to the user?
 
 What tool support (e.g., error-checking, development environments) does your project provide?
 
