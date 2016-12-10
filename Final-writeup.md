@@ -139,13 +139,11 @@ What is the basic computation that your language performs (i.e., what is the com
 
 What are the basic data structures in your DSL, if any? How does a the user create and manipulate data?
 
-* Each journal entry is added to an OrderedDict from Python's collections. So the users do not have to worry about entering the journals in a chronological order. The dictionary will be automatically sorted in a chronological order, once the user has written an entry.
+* Each journal entry is added to an OrderedDict from Python's collections. So the users do not have to worry about entering the journals in a chronological order. The dictionary will be automatically sorted in a chronological order, once the user has written an entry. The keys of this sorted dictionary are the Python's datetime object, while the values are the lists of entry components as strings, [what, why, rating, color]. 
+Following is an example of the sorted dictionary of journal entries.
 
-  Key:
-
-  Value:
-
-  example:
+> OrderedDict([(datetime.date(2016, 11, 11), ['nothing', 'nothingnothing', '4.5', 'g']), (datetime.date(2016, 12, 1), ['good', 'i went shopping', '7.5', 'c']), (datetime.date(2016, 12, 2), ['happy', 'i drank hot cocoa', '8', 'nc']), (datetime.date(2016, 12, 6), ['this', 'something happened', '4', 'r']), (datetime.date(2016, 12, 7), ['okay', 'nothing happened', '5', 'm']), (datetime.date(2016, 12, 8), ['good', "i didn't have any classes", '8', 'y'])])
+OrderedDict([(datetime.date(2016, 11, 11), ['nothing', 'nothingnothing', '4.5', 'g']), (datetime.date(2016, 12, 1), ['good', 'i went shopping', '7.5', 'c']), (datetime.date(2016, 12, 2), ['happy', 'i drank hot cocoa', '8', 'nc']), (datetime.date(2016, 12, 6), ['this', 'something happened', '4', 'r']), (datetime.date(2016, 12, 7), ['okay', 'nothing happened', '5', 'm']), (datetime.date(2016, 12, 8), ['good', "i didn't have any classes", '8', 'y'])])
 
 
 What are the basic control structures in your DSL, if any? How does the user specify or manipulate control flow?
