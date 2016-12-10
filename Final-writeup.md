@@ -189,11 +189,11 @@ Provide an overview of the architecture of your language: front, middle, and bac
 
 * MoodTracker is composed of 3 Python files: main.py, parseDate.py, and view.py
 
-  1. main.py is the the file that asks for and takes an input from the user. 
+  1. main.py is the the file that asks for and takes an input from the user. It imports the two other files, parseDate and view, as well as using pickle and the parsing package(https://github.com/r1chardj0n3s/parse).
      
      It has a function called "is_number(s)" which takes in a string s. It takes the input string that the user has entered in the place of rating, and return True if it's a float. 
   
-     main.py also has a function called "startEntry()", which takes in no input. It first asks the user for a raw_input in the form of a string.Then, using the parsing package(https://github.com/r1chardj0n3s/parse), it parses the string input to fetch different parts of the string as components of an entry: when, what, why, rating, and color. The components of what, why, rating, and color are put into a list, while when_date is passed into a function called "convertDate(string)" from parseDate.py. In the return statement of startEntry(), the function errorHandling(list, datetime, string) is called. The explanation of this function has been provided above. 
+     main.py also has a function called "startEntry()", which takes in no input. It first asks the user for a raw_input in the form of a string.Then, using the parsing package, it parses the string input to fetch different parts of the string as components of an entry: when, what, why, rating, and color. The components of what, why, rating, and color are put into a list, while when_date is passed into a function called "convertDate(string)" from parseDate.py. In the return statement of startEntry(), the function errorHandling(list, datetime, string) is called. The explanation of this function has been provided above. 
 
      This is a part of the code for the function startEntry() to show how parsing is done:
      
@@ -214,10 +214,20 @@ Provide an overview of the architecture of your language: front, middle, and bac
 
      The sample process of loading and sorting the dictionary is done in the functions createGraph() and createList(). Thye load the dictionary of entries, sort them in a chronological order, and each call a function from view.py, drawGraph(dictionary) and listmode(dictionary).
 
-     So main.py can be considered to be the main backend of the DSL.
+     Lastly, main.py contains a few lines of code that print and operate the text menu for the users and call functions corresponding to what the users choose. 
+
+     So main.py can be considered to act mainly in the back-end but have a little operating in the front-end as well. 
 
   2. parseDate.py
-     
+     parseDate.py's main purpose is to convert a input string into a Python datetime object. It is consisted of 3 functions: convertDate(string), n_days(string), and date(string). convertDate(string) check if the input string says "today", "yesterday", "previous day", or "a day ago", and converts it into a datetime object correspondingly. If the string is not one of those, it then checks if it is "n days ago", where n is an integer between 1 and 30. If it is, the function n_days(string) is called. If not, it goes to the else statemet, which calls the function date(string).
+
+     date(string) sees if the string matches any of the conventional date formats. (See the beginning of this document for more information). If the input string does not match any of these, the function returns None. 
+
+     A lot of the code in parseDate.py has been taken off from the feedbacks I found on the internet (e.g. stackoverflow). Based on the functions in it, parseDate.py can be considered to be completely in back-end of the DSL.
+
+  3. view.py is entirely front-end, since its two functions, drawGraph(dictionary) and listmode(dictionary), generate the graph and the list that are shown to the users when they choose the options to see them from the menu. 
+
+     drawGraph(dictionary) uses the API of matplotlib.pyplot to plot a bar graph. It takes in a sorted dictionary of entries, and puts all the ratings into a tuple for the y-axis. For the x-axis, the function takes all the dates from the keys of the dictionary and put them into a duple. So the graph has 0 to 10 on the y-axis to record ratings and the x-axis the dates in the form of month(number)-day-year.
 
 
 Intermediate representation: What data structure(s) in the host language do you use to represent a program in your DSL?
