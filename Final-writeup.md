@@ -1,8 +1,8 @@
 Name: Woky (Won Kyoung) Park
 
-MoodTracker is a Domain-Specific Language that users, even without any programming background, can use to log simple journal entries, describing their overall mood of the day (what), the reason behind it (why), rate the mood (rating), and choose a color for the specific bar that corresponds to the entry in the bar graph (color), in addition to specifying the date that corresponds to the entry. The graph will be generated from previously entered journals with the ratings as data points. 
+MoodTracker is a Domain-Specific Language that users, even without any programming background, can use to track their moods easily by logging simple journal entries, in which they describe their overall mood of the day (what), the reason behind it (why), rate the mood (rating), and choose a color for the specific bar that corresponds to the entry in the bar graph (color), in addition to specifying the date that corresponds to the entry. A graph or a list will be generated from previously entered journals with the ratings as data points. 
 
-Using this simple DSL, users will be able to log a simple journal entry with ease and speed, in addition to being able to retrieving their previous entries in a list mode or a graph mode. If they choose to see the trend of their moods in a graph, they will have the option of saving the graph as an image on their computer by clicking on the save icon on the bottom left of the graph.
+Using this simple DSL, users will be able to track their moods/well-being with ease and log a simple journal entry with speed, in addition to being able to retrieving their previous entries in a list mode or a graph mode. If they choose to see the trend of their moods in a graph, they will have the option of saving the graph as an image on their computer by clicking on the save icon on the bottom left of the graph.
 
 To us MoodTracker, the user will have to open Terminal or other command line interpreter available on their computer. 
 (Please read README.md to get more detailed instructions.)
@@ -157,12 +157,6 @@ However, to make sure that that users write the entry in the right syntax and ru
 
   If there are no errors detected, errorHandling() calls another function called "add_entry()" that adds the input entry to the ordered dictionary, sort the updated dictionary in the chronological order, and then store the sorted dictionary(OrderedDict) using pickle in a textfile called journal.txt. 
 
- 
-
-What is the basic computation that your language performs (i.e., what is the computational model)?
-
-What are the basic control structures in your DSL, if any? How does the user specify or manipulate control flow?
-
 * As explained above, the input to the program in MoodTracker is a long string, that should look a lot like a sentence in the natural language. This string has to be in a certain syntax, which is in the form of `On ____, I felt ____, because _____, rated _____, color _____,`. The letters can be upper or lower cased.This single string is taken in as an input. 
   
   Output can be in two different forms, depending on which option the users choose from the menu. If they choose 2, the graph mode, they are provided with a graph that shows the trend of the users' moods, therefore, helping them track their well-being easily. The other option of output is the listmode, where users can see their previous entries. Each entry in the list shows the components of what, why, and the rating. And each entry is numbered, so that users can see very easily how many journal entires they have written. Please see the images provided above for a sample graph and a sample list. 
@@ -170,13 +164,8 @@ What are the basic control structures in your DSL, if any? How does the user spe
 
 What tool support (e.g., error-checking, development environments) does your project provide?
 
-Are there any other DSLs for this domain? If so, what are they, and how does your language compare to these other languages?
 
-Note: Your language design overview can serve as a good first draft of the language design details section.
-
-Example program(s): Provide one or more examples that give the casual reader a good sense of your language. Include inputs and outputs. Think of this section as "Tutorial By Example". You might combine this section with the previous one, i.e., use examples to help describe your language.
-
-Language implementation: Describe your implementation. In particular, answer the following questions:
+* I found a Python command line tool (https://github.com/askedrelic/journal) that's similar to my DSL in that it lets users enter journals. However, the way users use this tool is vastly different from the way users would use my DSL; With this tool, the user doesn't have to follow any syntax rules, but just type in a string. And that entry will be saved in a text file. This may get very messy, since each entry is stored in a text file separately from other entries. To view what they had entered, they can say "journal --view" followed by a string that represents when, such as yesterday, 12 days ago, 8/14. Then, they will be presented with the string that inputted as an entry on that particular day. There are no other forms of seeing the entries (e.g. graph), so this tool can't really be used to **track** users moods. It's simply logging a journal. Also, it seems like with this tool, it's not possible for the user to see all the previous entries in a list or at once. They have to specify which entry from when they would like to see, which seems very inconvenient. 
 
 * I solely used Python to implement MoodTracker, mainly because of the various graph Python libraries that are available free at charge. The graph plotting library I ended up using is called matplotlib (http://matplotlib.org/index.html). Another benefit of using Python was that it is easy to create an image and let the user see it without having to open another application, since Python is built in such a way that it easily interacts with GUI.
 
@@ -184,8 +173,10 @@ Language implementation: Describe your implementation. In particular, answer the
 
 * MoodTracker has been designed specifically as an external DSL, so that users even without any programming background can use it, without having to learn any general-purpose languages, including the host language, Python.  
 
-Provide an overview of the architecture of your language: front, middle, and back-end, along with any technologies used to implement these components.
-"Parsing": How does your DSL take a user program and turn it into something that can be executed? How do the data and control structures of your DSL connect to the underlying semantic model?
+How "DSL-y" is your language? How close or far away is it from a general- purpose language?
+* As an external DSL, MoodTracker, I believe, is very far away, in terms of looks, from any general purpose language, including Python. It looks almost like the natural-language, except that you wouldn't say "On today", or "On yesterday" in English, and that you don't have to put a comma after every component of a sentence.  
+
+  Also, in terms of what it can do, I would say MoodTracker is very DSL-y. Even though users have enough expressibility, their flexibility doesn't extend beyond a point of the initial purpose of the language, which is to create a graph and a list from simple journal entries. They can't plot any other graph than a bar graph that plots the ratings they inputted in their entries or build something else using this DSL as if it was a general purpose language. The purpose of this DSL is very "domain-specific", which is simple tracking and logging of users' moods in the form of journals. 
 
 * MoodTracker is composed of 3 Python files: main.py, parseDate.py, and view.py
 
@@ -223,7 +214,7 @@ Provide an overview of the architecture of your language: front, middle, and bac
 
      date(string) sees if the string matches any of the conventional date formats. (See the beginning of this document for more information). If the input string does not match any of these, the function returns None. 
 
-     A lot of the code in parseDate.py has been taken off from the feedbacks I found on the internet (e.g. stackoverflow). Based on the functions in it, parseDate.py can be considered to be completely in back-end of the DSL.
+     A lot of the code in parseDate.py has been taken from the feedbacks/open-source-code I found on the internet (e.g. stackoverflow, github). Based on the functions in it, parseDate.py can be considered to be completely in back-end of the DSL.
 
   3. view.py is entirely front-end, since its two functions, drawGraph(dictionary) and listmode(dictionary), generate the graph and the list that are shown to the users when they choose the options to see them from the menu. 
 
@@ -234,14 +225,18 @@ Provide an overview of the architecture of your language: front, middle, and bac
 
 Execution: How did you implement the computational model? Describe the structure of your code and any special programming techniques you used to implement your language. In particular, how do the semantics of your host language differ from the semantics of your DSL?
 
-Note: Your language implementation overview can serve as a good first draft of language implementation section.
+* I am pleased with the fact that MoodTracker lives up to its name; It is very easy to see the fluctuations of the user's mood in a bar graph, and it's also very easy for the user to make a record of their moods, since they sipmly have to rate their feelings with a number between 0 and 10. I am also happy with the expressibility that's given to the user, mainly their ability to choose a color for a bar that corresponds to each entry just by entering a character. The graph can be easily saved in a png file, which adds to what the user can do with this DSL. 
 
-How "DSL-y" is your language? How close or far away is it from a general- purpose language?
+* I wish I had the time to achieve the stretch goals I laid out for myself at the beginning of the project. I wanted to have an additional component of where that is in the form of `at {where},` in the entry and have it optional. However, due to the limitations of the parsing package I used, I found it too hard to make a component optional while keeping the rest compulsory. 
 
-What works well in your language? What are you particularly pleased with?
+  I would have also liked if the user could say `Thursday` and the string would be automatically converted into a datetime object that corresponds to the most recent Thursday. 
 
-What could be improved? For example, how could the user's experience be better? How might your implementation be simpler or more cohesive? Are there more features you'd like to have? Does your current implementation differ from your larger vision for the language?
+  Additionally, I would have liked it if the user had the flexibility of being grammatically wrong slightly. For example, it would have been nice if the string would be converted into a datetime object correctly even if the user missed a space between 3 and days in `On 3 days ago` 
+
+  Lastly, I wish I followed through my initial plan of allowing users to choose a type of graph they want to create from previously written entries, like bar, scatter, pie, etc. For now, MoodTracker only offers bar graph. 
 
 Re-visit your evaluation plan from the beginning of the project. Which tools have you used to evaluate the quality of your design? What have you learned from these evaluations? Have you made any significant changes as a result of these tools, the critiques, or user tests?
 
-Where did you run into trouble and why? For example, did you come up with some syntax that you found difficult to implement, given your host language choice? Did you want to support multiple features, but you had trouble getting them to play well together?
+* The troubles I ran into are deeply related to the stretch goals I failed to achieve, stated above. I wanted to have an additional component of where and have it optional, since not every journal entry needs a particular place where something happened. However, it seemed impossible to make something optional using the parser package I used. This would have been possible if I used Scala or Haskell for the parsing part and kept using Python for plotting a graph, since Scala and Haskell provides such great parser combinators. 
+
+  I also wanted to let the user write a day in the place of when. For example, they would have said "Thursday" and the string would be automatically converted into a datetime object that corresponds to the most recent past Thursday. I imagine this wouldn't have been too hard; Find what today's day is, how many days it is apart from the when component of the input string, and decrement from the current date by that many days. However, I had the time constraint, which led me to push this to last minute.
