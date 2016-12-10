@@ -155,7 +155,7 @@ However, to make sure that that users write the entry in the right syntax and ru
   > Error: Please make sure the character(s) you entered for color is one of the below. 
   > b, g, r, c, m, y, k, w, nc
 
-  If there are no errors detected, errorHandling() calls another function called "add_entry()" that adds the input entry to the ordered dictionary, and store it using pickle. 
+  If there are no errors detected, errorHandling() calls another function called "add_entry()" that adds the input entry to the ordered dictionary, and store the updated dictionary using pickle in a textfile called journal.txt. 
 
  
 
@@ -210,6 +210,13 @@ Provide an overview of the architecture of your language: front, middle, and bac
       
       > yesterday
       
+      When the input has the right format of the date, a number as the rating, and right character(s) for color, errorHandling(list, datetime, string) calls a function called add_entry(list, datetime). Then, add_entry loads the dictionary of previously written entries using pickle, update the dictionary with a new key (datetime) and a new value ([what, why, rating, color), sort the dictionary in a chronological order, and store the sorted OrderedDict back in the textfile using pickle. 
+
+     The sample process of loading and sorting the dictionary is done in the functions createGraph() and createList(). Thye load the dictionary of entries, sort them in a chronological order, and each call a function from view.py, drawGraph(dictionary) and listmode(dictionary).
+
+     So main.py can be considered to be the main backend of the DSL.
+
+  2. parseDate.py
      
 
 
