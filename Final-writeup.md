@@ -149,9 +149,9 @@ However, to make sure that that users write the entry in the right syntax and ru
 
 * When the user chooses the option 1 to create an entry, the function called "errorHandling()" is called and it takes in a list of strings ([what, why, rating, color]), a datetime object (when), and a string (characters for color). 
 
-  When the string inputted for when is passed onto the function "convertDate()" from parseDate.py and it's not in the format that is recognized, it returns None. So the function errorHandling() checks if the input datetime object is None, and if it is, it prints "Error: Please check if the date is in a right format.". Then, the user will be prompted with the text menu again. No entry has been added to the dictionary. 
+  When the string inputted for when is passed onto the function "convertDate()" from parseDate.py and it's not in the format that is recognized, it returns None. So the function errorHandling() checks if the input datetime object is None, and if it is, it prints `"Error: Please check if the date is in a right format."`. Then, the user will be prompted with the text menu again. No entry has been added to the dictionary. 
 
-  Then, errorHandling() checks if the input string received in the place of rating is a number. It can be any number, including decimals, between 0 and 10. If the string isn't a number, it prints "Error: Please check if the rating is a number." and the user will be prompted with the text menu. No entry has been added to the dictionary. 
+  Then, errorHandling() checks if the input string received in the place of rating is a number. It can be any number, including decimals, between 0 and 10. If the string isn't a number, it prints `"Error: Please check if the rating is a number."` and the user will be prompted with the text menu. No entry has been added to the dictionary. 
 
   Lastly, errorHandling() also checks if the input character(s) received in the place of color is, in fact, one of the characters available ('b','g','r','c','m','y','k','nc'). If it isn't, the user will be prompted with the text menu, with this error message, and no entry has been added to the dictionary: 
 
