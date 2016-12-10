@@ -30,7 +30,6 @@ If they choose option 1, they will be prompted with the following message that h
  
 > b = blue, g = green, r = red, c = cyan, m = magenta, y = yellow, k = black, nc = default
 
-
 As seen in the above, the syntax of this DSL looks a lot like natural languages, which contributes to the convenience for the users. Thanks to the natural-languages-like syntax of the DSL, users without programming background don't have to learn a general-purpose language to store a set of journal entries, retrieve the stored data to generate a graph or a list. 
 
 An example entry would be:
@@ -139,7 +138,7 @@ Following is an example of what the sorted dictionary looks like when it's of th
 
   > OrderedDict([(datetime.date(2016, 11, 11), ['nothing', 'nothingnothing', '4.5', 'g']), (datetime.date(2016, 12, 1), ['good', 'i went shopping', '7.5', 'c']), (datetime.date(2016, 12, 2), ['happy', 'i drank hot cocoa', '8', 'nc']), (datetime.date(2016, 12, 6), ['this', 'something happened', '4', 'r']), (datetime.date(2016, 12, 7), ['okay', 'nothing happened', '5', 'm']), (datetime.date(2016, 12, 8), ['good', "i didn't have any classes", '8', 'y'])])
 
-  This sorted dictionary is stored and loaded using pickle. 
+  This sorted dictionary is stored in and loaded from a text file using pickle. 
 
   For now, due to the time constraint, I have not implemented this DSL in such a way that users would be able to make changes in the entries they already wrote. So once an entry is added to the dictionary, it can't be changed. 
 However, to make sure that that users write the entry in the right syntax and rules, there exist helpful error messages.
@@ -161,10 +160,6 @@ However, to make sure that that users write the entry in the right syntax and ru
   
   Output can be in two different forms, depending on which option the users choose from the menu. If they choose 2, the graph mode, they are provided with a graph that shows the trend of the users' moods, therefore, helping them track their well-being easily. The other option of output is the listmode, where users can see their previous entries. Each entry in the list shows the components of what, why, and the rating. And each entry is numbered, so that users can see very easily how many journal entires they have written. Please see the images provided above for a sample graph and a sample list. 
 
-
-What tool support (e.g., error-checking, development environments) does your project provide?
-
-
 * I found a Python command line tool (https://github.com/askedrelic/journal) that's similar to my DSL in that it lets users enter journals. However, the way users use this tool is vastly different from the way users would use my DSL; With this tool, the user doesn't have to follow any syntax rules, but just type in a string. And that entry will be saved in a text file. This may get very messy, since each entry is stored in a text file separately from other entries. To view what they had entered, they can say "journal --view" followed by a string that represents when, such as yesterday, 12 days ago, 8/14. Then, they will be presented with the string that inputted as an entry on that particular day. There are no other forms of seeing the entries (e.g. graph), so this tool can't really be used to **track** users moods. It's simply logging a journal. Also, it seems like with this tool, it's not possible for the user to see all the previous entries in a list or at once. They have to specify which entry from when they would like to see, which seems very inconvenient. 
 
 * I solely used Python to implement MoodTracker, mainly because of the various graph Python libraries that are available free at charge. The graph plotting library I ended up using is called matplotlib (http://matplotlib.org/index.html). Another benefit of using Python was that it is easy to create an image and let the user see it without having to open another application, since Python is built in such a way that it easily interacts with GUI.
@@ -173,7 +168,6 @@ What tool support (e.g., error-checking, development environments) does your pro
 
 * MoodTracker has been designed specifically as an external DSL, so that users even without any programming background can use it, without having to learn any general-purpose languages, including the host language, Python.  
 
-How "DSL-y" is your language? How close or far away is it from a general- purpose language?
 * As an external DSL, MoodTracker, I believe, is very far away, in terms of looks, from any general purpose language, including Python. It looks almost like the natural-language, except that you wouldn't say "On today", or "On yesterday" in English, and that you don't have to put a comma after every component of a sentence.  
 
   Also, in terms of what it can do, I would say MoodTracker is very DSL-y. Even though users have enough expressibility, their flexibility doesn't extend beyond a point of the initial purpose of the language, which is to create a graph and a list from simple journal entries. They can't plot any other graph than a bar graph that plots the ratings they inputted in their entries or build something else using this DSL as if it was a general purpose language. The purpose of this DSL is very "domain-specific", which is simple tracking and logging of users' moods in the form of journals. 
@@ -199,7 +193,7 @@ How "DSL-y" is your language? How close or far away is it from a general- purpos
       
       `print when = parse.parse("on {when}, i felt {what}, because {why}, rated {rating}, color {color},", entry).named['when']`
       
-      > yesterday
+      ` > yesterday`
       
       When the input has the right format of the date, a number as the rating, and right character(s) for color, errorHandling(list, datetime, string) calls a function called add_entry(list, datetime). Then, add_entry loads the dictionary of previously written entries using pickle, update the dictionary with a new key (datetime) and a new value ([what, why, rating, color), sort the dictionary in the chronological order, and store the sorted OrderedDict back in the textfile using pickle. 
 
@@ -222,9 +216,6 @@ How "DSL-y" is your language? How close or far away is it from a general- purpos
 
      listmode(dictionary) simply iterates through the sorted dictionary and prints out one entry at a time. 
 
-
-Execution: How did you implement the computational model? Describe the structure of your code and any special programming techniques you used to implement your language. In particular, how do the semantics of your host language differ from the semantics of your DSL?
-
 * I am pleased with the fact that MoodTracker lives up to its name; It is very easy to see the fluctuations of the user's mood in a bar graph, and it's also very easy for the user to make a record of their moods, since they sipmly have to rate their feelings with a number between 0 and 10. I am also happy with the expressibility that's given to the user, mainly their ability to choose a color for a bar that corresponds to each entry just by entering a character. The graph can be easily saved in a png file, which adds to what the user can do with this DSL. 
 
 * I wish I had the time to achieve the stretch goals I laid out for myself at the beginning of the project. I wanted to have an additional component of where that is in the form of `at {where},` in the entry and have it optional. However, due to the limitations of the parsing package I used, I found it too hard to make a component optional while keeping the rest compulsory. 
@@ -235,7 +226,9 @@ Execution: How did you implement the computational model? Describe the structure
 
   Lastly, I wish I followed through my initial plan of allowing users to choose a type of graph they want to create from previously written entries, like bar, scatter, pie, etc. For now, MoodTracker only offers bar graph. 
 
-Re-visit your evaluation plan from the beginning of the project. Which tools have you used to evaluate the quality of your design? What have you learned from these evaluations? Have you made any significant changes as a result of these tools, the critiques, or user tests?
+* My initial evaluation plan included feedback from my critique partners and getting one or two people to test-use my DSL, and I have successfully made use of both. My critique partners gave me a feedback that because each journal entry is about the user's overall mood of the day, they shouldn't have to specify where. So based on their feedback, I got rid of the "where" component of the entry, so this was a major syntax change in my DSL. 
+
+  I also got two people, one of who does not have any programming background, to test-use my DSL briefly to make sure that my DSL was being implemented in the right direction and in line with the purposes of the DSL that I laid out initially, and to see if it's really easy for the users to track and see the trends of their well-being using my DSL.
 
 * The troubles I ran into are deeply related to the stretch goals I failed to achieve, stated above. I wanted to have an additional component of where and have it optional, since not every journal entry needs a particular place where something happened. However, it seemed impossible to make something optional using the parser package I used. This would have been possible if I used Scala or Haskell for the parsing part and kept using Python for plotting a graph, since Scala and Haskell provides such great parser combinators. 
 
