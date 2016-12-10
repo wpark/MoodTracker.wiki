@@ -201,8 +201,11 @@ Provide an overview of the architecture of your language: front, middle, and bac
      `what = parse("On {when}, I felt {what}, because {why}, rated {rating}, color {color},", entry).named['what']`
       
       And below is an additional example to show how parsing would work with a certain input:
+      
       > import parse      
+      
       > entry = 'on yesterday, i felt good, because i slept a lot, rated 8, color y,'
+      
       > print when = parse.parse("on {when}, i felt {what}, because {why}, rated {rating}, color {color},", entry).named['when']
       yesterday
       
