@@ -159,6 +159,8 @@ However, to make sure that that users write the entry in the right syntax and ru
   > Error: Please make sure the character(s) you entered for color is one of the below. 
   > b, g, r, c, m, y, k, w, nc
 
+  If there are no errors detected, errorHandling() calls another function called "add_entry()" that adds the input entry to the ordered dictionary, and store it using pickle. 
+
  
 
 
@@ -176,8 +178,9 @@ Example program(s): Provide one or more examples that give the casual reader a g
 
 Language implementation: Describe your implementation. In particular, answer the following questions:
 
-What host language did you use (i.e., in what language did you implement your DSL)? Why did you choose this host language (i.e., why is it well-suited for your language design)?
+* I solely used Python to implement MoodTracker, mainly because of the various graph Python libraries that are available free at charge. The graph plotting library I ended up using is called matplotlib (http://matplotlib.org/index.html). Another benefit of using Python was that it is easy to create an image and let the user see it without having to open another application, since Python is built in such a way that it easily interacts with GUI.
 
+  At the beginning of the project, I considered using Scala for the parsing part of the DSL, because Scala offers great parser combinators. However, I was not entirely sure how to bridge the Scala part of the DSL and the Python part. I found a Python parsing package (https://github.com/r1chardj0n3s/parse) after hours and researching. This package is included as "parse.py" in the MoodTracker folder.
 
 * MoodTracker has been designed specifically as an external DSL, so that users even without any programming background can use it, without having to learn any general-purpose languages, including the host language, Python.  
 
@@ -189,7 +192,6 @@ Intermediate representation: What data structure(s) in the host language do you 
 Execution: How did you implement the computational model? Describe the structure of your code and any special programming techniques you used to implement your language. In particular, how do the semantics of your host language differ from the semantics of your DSL?
 
 Note: Your language implementation overview can serve as a good first draft of language implementation section.
-
 
 How "DSL-y" is your language? How close or far away is it from a general- purpose language?
 
